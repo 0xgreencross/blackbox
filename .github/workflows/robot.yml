@@ -47,4 +47,4 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run robot-clock.yml --ref main -R "${{ github.repository }}" || true
+        run: gh workflow run robot-clock.yml --ref main -R "${{ github.repository }}" || echo "::error title=robot clock not started::robot-clock.yml could not be dispatched (is it disabled?). Landings will not fire on their own until it runs."
