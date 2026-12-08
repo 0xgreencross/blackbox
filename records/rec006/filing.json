@@ -1,0 +1,12 @@
+{
+ "rec": 6,
+ "passHash": "0x55b50d8084ca45d9f4645bd62ffd4aba68b748eda393dde58c9512f355b4c155",
+ "blockMinutes": 352,
+ "windowOpen": "2026-12-08T18:15:28Z",
+ "deadline": "2026-12-09T01:37:00Z",
+ "cap": 6,
+ "price": "44266666666666666",
+ "allowPastOpen": false,
+ "dossier": "MIA|LAX|2026-12-08|24B|352|3763|",
+ "network": "mainnet"
+}
