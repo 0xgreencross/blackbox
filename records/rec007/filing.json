@@ -1,0 +1,12 @@
+{
+ "rec": 7,
+ "passHash": "0xe2b77fe6b9618eb47fddd5fef027a19418e29d27c25e528e0b9a888bb291bc2f",
+ "blockMinutes": 890,
+ "windowOpen": "2026-12-09T06:40:32Z",
+ "deadline": "2026-12-09T22:30:00Z",
+ "cap": 13,
+ "price": "13000000000000000",
+ "allowPastOpen": false,
+ "dossier": "LAX|TPE|2026-12-08|48K|890|10922|",
+ "network": "mainnet"
+}
