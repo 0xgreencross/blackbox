@@ -1,0 +1,12 @@
+{
+ "rec": 8,
+ "passHash": "0xc19ba49dae00a7d849f57de42959439a8bd13d7ee99f5fe1de570a8e79413f0f",
+ "blockMinutes": 330,
+ "windowOpen": "2026-12-10T07:11:17Z",
+ "deadline": "2026-12-10T07:35:00Z",
+ "cap": 6,
+ "price": "44266666666666666",
+ "allowPastOpen": false,
+ "dossier": "TPE|DPS|2026-12-10|33A|330|3818|",
+ "network": "mainnet"
+}
